@@ -4,7 +4,7 @@ window.YIQI_HUA_CONFIG = {
   purchaseHeadline: "先购买 App，再解锁完整创作",
   purchaseCta: "App Store 购买与订阅",
   checkoutCta: "前往 App Store 购买",
-  purchaseUrl: "https://apps.apple.com/app/id0000000000",
+  purchaseUrl: "https://apps.apple.com/app/id6785204345",
   supportEmail: "support@yiqihua.app",
-  drawingResourcesUrl: "https://yiqihua.app/resources/drawing-resources.json"
+  drawingResourcesUrl: "https://z272258483.github.io/resources/drawing-resources.json"
 };
