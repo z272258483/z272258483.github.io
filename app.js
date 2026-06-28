@@ -1,5 +1,5 @@
 const CONFIG = window.YIQI_HUA_CONFIG || {};
-const PURCHASE_URL = CONFIG.purchaseUrl || "https://apps.apple.com/app/id0000000000";
+const PURCHASE_URL = CONFIG.purchaseUrl || "https://apps.apple.com/app/id6785204345";
 const DRAWING_RESOURCES_URL = CONFIG.drawingResourcesUrl || "./resources/drawing-resources.json";
 const DRAWING_RESOURCES_CACHE_KEY = "yiqi-hua-drawing-resources";
 const AUTOSAVE_CANVAS_KEY = "yiqi-hua-autosaved-canvas";

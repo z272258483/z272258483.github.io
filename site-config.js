@@ -5,6 +5,6 @@ window.YIQI_HUA_CONFIG = {
   purchaseCta: "App Store 购买与订阅",
   checkoutCta: "前往 App Store 购买",
   purchaseUrl: "https://apps.apple.com/app/id6785204345",
-  supportEmail: "support@yiqihua.app",
+  supportEmail: "272258483@qq.com",
   drawingResourcesUrl: "https://z272258483.github.io/resources/drawing-resources.json"
 };
