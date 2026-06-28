@@ -1,0 +1,45 @@
+{
+  "version": "2026.06.21-1",
+  "updatedAt": "2026-06-21",
+  "premiumLabel": "完整创作包",
+  "prompts": [
+    "画一条会唱歌的小路",
+    "给月亮设计一顶帽子",
+    "画一座云朵游乐园",
+    "让海底开一场舞会",
+    "画一辆会飞的早餐车",
+    "把今天的心情变成花园",
+    "画一个住在星星里的家",
+    "给雨滴画上朋友",
+    "画一只会送信的云朵",
+    "给彩虹设计一个秘密基地",
+    "画一个会发光的树屋",
+    "给小机器人设计一场生日会",
+    "画一座装满笑声的图书馆",
+    "把晚安故事画成一条河"
+  ],
+  "turns": ["小朋友", "大朋友"],
+  "colors": [
+    { "name": "红色", "value": "#fb5151" },
+    { "name": "橙色", "value": "#ffb12f" },
+    { "name": "黄色", "value": "#ffe156" },
+    { "name": "绿色", "value": "#4ecb71" },
+    { "name": "蓝色", "value": "#38a3ff" },
+    { "name": "紫色", "value": "#8e62ff" },
+    { "name": "粉色", "value": "#ff7ab6" },
+    { "name": "青色", "value": "#21c6c8" },
+    { "name": "深色", "value": "#2b3340" },
+    { "name": "白色", "value": "#ffffff" }
+  ],
+  "rainbowColors": ["#fb5151", "#ffb12f", "#ffe156", "#4ecb71", "#21c6c8", "#38a3ff", "#8e62ff", "#ff7ab6"],
+  "stamps": [
+    { "id": "star", "name": "星星", "enabled": true },
+    { "id": "heart", "name": "爱心", "enabled": true },
+    { "id": "flower", "name": "花朵", "enabled": true }
+  ],
+  "hotUpdate": {
+    "mode": "network-first",
+    "description": "部署后只要替换此 JSON 文件，网页和原生 App 下次启动即可加载新的灵感题、配色和启用的印章。",
+    "resourcePack": "14 prompts / 10 colors / 3 stamps"
+  }
+}

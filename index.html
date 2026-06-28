@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="一起画是一款适合小朋友和家长共同创作的付费互动绘画 App，支持 iPhone、iPad、电脑、触控笔和离线绘画。" />
+    <meta name="keywords" content="儿童绘画App,亲子互动,绘画软件,iPad绘画,Apple Pencil,儿童创作" />
+    <meta property="og:title" content="一起画 - 亲子互动绘画 App" />
+    <meta property="og:description" content="亲子轮流创作、灵感提示、彩虹画笔与作品保存。App Store 付费下载，完整功能 ¥15/月自动续订。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="./assets/hero-showcase.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#fff7d6" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="一起画" />
+    <link rel="apple-touch-icon" href="./assets/app-icon.png" />
+    <link rel="icon" href="./assets/app-icon.png" />
+    <title>一起画</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero" id="top">
+        <img class="hero-art" src="./assets/hero-showcase.png" alt="" />
+        <nav class="site-nav" aria-label="产品导航">
+          <a class="nav-brand" href="#top" aria-label="一起画首页">
+            <img src="./assets/app-icon.png" alt="" />
+          <span>一起画</span>
+        </a>
+        <div class="nav-actions">
+          <a href="#studio">体验</a>
+          <a href="#pricing">价格</a>
+          <a href="./support.html">支持</a>
+        </div>
+      </nav>
+
+        <div class="hero-copy">
+          <p class="eyebrow">iPhone · iPad · Mac/PC</p>
+          <h1>让孩子爱上表达的互动绘画 App</h1>
+          <p class="hero-subtitle">亲子轮流创作、灵感提示、彩虹画笔与作品保存。App Store 付费下载，完整功能 ¥15/月自动续订。</p>
+          <div class="hero-buttons">
+            <button class="primary-cta" id="startDrawing" type="button">立即体验</button>
+            <a class="secondary-cta" href="./purchase.html" data-config="purchaseCta">App Store 购买与订阅</a>
+          </div>
+          <div class="trust-row" aria-label="产品亮点">
+            <span>无广告</span>
+            <span>Apple ID 订阅</span>
+            <span>可在 App Store 取消</span>
+            <span>离线可画</span>
+            <span>适合 Apple Pencil</span>
+            <span>作品保存在本机</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="value-strip" aria-label="核心价值">
+        <article>
+          <strong>亲子共创</strong>
+          <span>轮流画、一起想、把聊天变成画面。</span>
+        </article>
+        <article>
+          <strong>孩子友好</strong>
+          <span>大按钮、触控优化、不会被复杂菜单打断。</span>
+        </article>
+        <article>
+          <strong>付费质感</strong>
+          <span>精美图标、跨设备体验和可保存作品。</span>
+        </article>
+      </section>
+
+      <section class="pricing-band" id="pricing" aria-label="购买">
+        <div>
+          <p class="eyebrow" data-config="purchaseMode">付费下载 + App Store 订阅</p>
+          <h2 data-config="purchaseHeadline">先购买 App，再解锁完整创作</h2>
+          <p>App 本体通过 App Store 付费下载；完整画笔、印章、灵感卡和保存功能通过 ¥15/月自动续订订阅解锁，适合家庭设备长期使用。</p>
+        </div>
+        <div class="pricing-actions">
+          <a class="primary-cta" href="./purchase.html" data-config="checkoutCta">前往 App Store 购买</a>
+          <a class="secondary-cta compact" href="#studio">先试试看</a>
+        </div>
+      </section>
+
+      <section class="app-shell" id="studio">
+        <section class="topbar" aria-label="绘画工具">
+          <div class="brand">
+            <div class="brand-mark" aria-hidden="true">
+              <img src="./assets/app-icon.png" alt="" />
+            </div>
+            <div>
+              <h2>一起画</h2>
+              <p id="promptText">画一条会唱歌的小路</p>
+            </div>
+          </div>
+
+          <div class="turn-card" aria-live="polite">
+            <button class="icon-button" id="turnButton" type="button" aria-label="切换轮到谁画" title="切换轮到谁画">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 7h11l-3-3M17 17H6l3 3" />
+                <path d="M18 7a7 7 0 0 1-2 10M6 17A7 7 0 0 1 8 7" />
+              </svg>
+            </button>
+            <span id="turnLabel">小朋友</span>
+          </div>
+
+          <div class="actions">
+            <button class="icon-button" id="newPrompt" type="button" aria-label="换一个灵感" title="换一个灵感">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" />
+                <circle cx="12" cy="12" r="3.2" />
+              </svg>
+            </button>
+            <button class="icon-button" id="undoButton" type="button" aria-label="撤销" title="撤销">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 7 5 11l4 4" />
+                <path d="M5 11h9a5 5 0 1 1 0 10h-2" />
+              </svg>
+            </button>
+            <button class="icon-button" id="redoButton" type="button" aria-label="重做" title="重做">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="m15 7 4 4-4 4" />
+                <path d="M19 11h-9a5 5 0 1 0 0 10h2" />
+              </svg>
+            </button>
+            <button class="icon-button" id="saveButton" type="button" aria-label="保存图片" title="保存图片">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 4h12l2 2v14H5Z" />
+                <path d="M8 4v6h8V4M8 20v-6h8v6" />
+              </svg>
+            </button>
+            <button class="icon-button danger" id="clearButton" type="button" aria-label="清空画布" title="清空画布">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 7h16M9 7V4h6v3M7 7l1 13h8l1-13" />
+                <path d="M10 11v5M14 11v5" />
+              </svg>
+            </button>
+          </div>
+        </section>
+
+        <section class="workspace">
+          <aside class="tool-panel" aria-label="画笔设置">
+            <div class="tool-group segmented" role="tablist" aria-label="工具">
+              <button class="tool-button active" data-tool="brush" type="button" aria-label="画笔" title="画笔">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 20c3 0 5-1 5-4 0-1 0-2 1-3l8-8 3 3-8 8c-1 1-2 1-3 1-3 0-4 2-6 3Z" />
+                </svg>
+              </button>
+              <button class="tool-button" data-tool="rainbow" type="button" aria-label="彩虹笔" title="彩虹笔">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M4 17a8 8 0 0 1 16 0" />
+                  <path d="M8 17a4 4 0 0 1 8 0" />
+                  <path d="M12 17h.1" />
+                </svg>
+              </button>
+              <button class="tool-button" data-tool="eraser" type="button" aria-label="橡皮擦" title="橡皮擦">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m4 15 9-9 7 7-6 6H8Z" />
+                  <path d="m11 20 9-9" />
+                </svg>
+              </button>
+              <button class="tool-button" data-tool="stamp" type="button" aria-label="印章" title="印章">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M8 21h8M7 17h10l-2-5H9Z" />
+                  <path d="M10 12V5a2 2 0 0 1 4 0v7" />
+                </svg>
+              </button>
+            </div>
+
+            <div class="tool-group colors" aria-label="颜色">
+              <button class="swatch active" data-color="#fb5151" style="--swatch:#fb5151" type="button" aria-label="红色"></button>
+              <button class="swatch" data-color="#ffb12f" style="--swatch:#ffb12f" type="button" aria-label="橙色"></button>
+              <button class="swatch" data-color="#ffe156" style="--swatch:#ffe156" type="button" aria-label="黄色"></button>
+              <button class="swatch" data-color="#4ecb71" style="--swatch:#4ecb71" type="button" aria-label="绿色"></button>
+              <button class="swatch" data-color="#38a3ff" style="--swatch:#38a3ff" type="button" aria-label="蓝色"></button>
+              <button class="swatch" data-color="#8e62ff" style="--swatch:#8e62ff" type="button" aria-label="紫色"></button>
+              <button class="swatch" data-color="#2b3340" style="--swatch:#2b3340" type="button" aria-label="深色"></button>
+              <button class="swatch" data-color="#ffffff" style="--swatch:#ffffff" type="button" aria-label="白色"></button>
+            </div>
+
+            <div class="tool-group sizes" aria-label="画笔大小">
+              <input id="sizeSlider" type="range" min="4" max="42" value="16" aria-label="画笔大小" />
+              <div class="size-preview" id="sizePreview" aria-hidden="true"></div>
+            </div>
+
+            <div class="tool-group stamps" aria-label="印章图案">
+              <button class="stamp-button active" data-stamp="star" type="button" aria-label="星星" title="星星">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="m12 3 2.6 5.4 5.9.8-4.2 4.1 1 5.8-5.3-2.8-5.3 2.8 1-5.8L3.5 9.2l5.9-.8Z" />
+                </svg>
+              </button>
+              <button class="stamp-button" data-stamp="heart" type="button" aria-label="爱心" title="爱心">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12 20S4 15 4 9a4 4 0 0 1 7-2.6A4 4 0 0 1 18 9c0 6-6 11-6 11Z" />
+                </svg>
+              </button>
+              <button class="stamp-button" data-stamp="flower" type="button" aria-label="花朵" title="花朵">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <circle cx="12" cy="12" r="2.4" />
+                  <path d="M12 4c2 2 2 4 0 6-2-2-2-4 0-6ZM12 20c-2-2-2-4 0-6 2 2 2 4 0 6ZM4 12c2-2 4-2 6 0-2 2-4 2-6 0ZM20 12c-2 2-4 2-6 0 2-2 4-2 6 0Z" />
+                </svg>
+              </button>
+            </div>
+          </aside>
+
+          <section class="canvas-card" aria-label="画布区域">
+            <div class="prompt-card" id="promptCard" aria-live="polite">
+              <span class="prompt-card-label">今日灵感</span>
+              <strong id="promptCardText">画一条会唱歌的小路</strong>
+              <small><span id="promptTurnText">小朋友</span>先画 · <span id="resourceStatusText">正在检查资源</span> · <span id="resourceVersionText">bundled</span></small>
+            </div>
+            <div class="premium-status-card" aria-label="订阅与资源状态">
+              <div>
+                <span>完整功能</span>
+                <strong data-config="priceText">¥15/月</strong>
+              </div>
+              <div>
+                <span>资源包</span>
+                <strong id="resourcePackText">8 灵感 · 8 色 · 3 印章</strong>
+              </div>
+              <a href="./purchase.html" data-config="purchaseCta">购买与订阅</a>
+            </div>
+            <canvas id="drawingCanvas"></canvas>
+            <div class="confetti-layer" id="confettiLayer" aria-hidden="true"></div>
+          </section>
+        </section>
+      </section>
+
+      <footer class="site-footer">
+        <span>© 2026 一起画</span>
+        <a href="./privacy.html">隐私政策</a>
+        <a href="./terms.html">服务条款</a>
+        <a href="./support.html">支持</a>
+      </footer>
+    </main>
+
+    <script src="./site-config.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

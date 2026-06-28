@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yiqihua.app/sitemap.xml
